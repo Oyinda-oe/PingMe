@@ -1,0 +1,2 @@
+export const supabaseUrl = "https://ewmixyhcfmebczunysrp.supabase.co"
+export const supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV3bWl4eWhjZm1lYmN6dW55c3JwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTAzMzYyOTEsImV4cCI6MjA2NTkxMjI5MX0.Coq1fCQLpIFPhEgDF1W7YelYEDpjeaWu7v9bVBTtjvo"
